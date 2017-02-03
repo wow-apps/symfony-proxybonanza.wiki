@@ -34,3 +34,16 @@
 ### Preview:
 
 [![Update command preview](http://cdn.wow-apps.pro/proxybonanza/symfony-proxybonanza_command-random.jpg)](http://cdn.wow-apps.pro/proxybonanza/symfony-proxybonanza_command-random.jpg)
+
+
+## Test local proxies
+
+### Command:
+
+```bash
+./bin/console proxybonanza:test
+```
+
+### Preview:
+
+[![Update command preview](http://cdn.wow-apps.pro/proxybonanza/symfony-proxybonanza_command-test.jpg)](http://cdn.wow-apps.pro/proxybonanza/symfony-proxybonanza_command-test.jpg)
