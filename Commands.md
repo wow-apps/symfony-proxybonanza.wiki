@@ -18,6 +18,10 @@
 |:---:|:---:|:---:|---|
 | --skip-tests | false | Skip test of every remote proxy |
 
+```bash
+./bin/console proxybonanza:update --skip-tests
+```
+
 ### Preview:
 
 [![Update command preview](http://cdn.wow-apps.pro/proxybonanza/symfony-proxybonanza_command-update.jpg)](http://cdn.wow-apps.pro/proxybonanza/symfony-proxybonanza_command-update.jpg)
@@ -49,3 +53,27 @@
 ### Preview:
 
 [![Update command preview](http://cdn.wow-apps.pro/proxybonanza/symfony-proxybonanza_command-test.jpg)](http://cdn.wow-apps.pro/proxybonanza/symfony-proxybonanza_command-test.jpg)
+
+
+
+## Show proxies list:
+
+### Command:
+
+```bash
+./bin/console proxybonanza:list
+```
+
+### Options:
+
+| Option | Default value | Accept values |
+|:---:|:---:|:---:|---|
+| --show | "all" | [all | remote | local] |
+
+```bash
+./bin/console proxybonanza:list --show=remote
+```
+
+### Preview:
+
+[![Update command preview](http://cdn.wow-apps.pro/proxybonanza/symfony-proxybonanza_command-list.jpg)](http://cdn.wow-apps.pro/proxybonanza/symfony-proxybonanza_command-list.jpg)
