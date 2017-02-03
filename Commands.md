@@ -21,3 +21,16 @@
 ### Preview:
 
 [![Update command preview](http://cdn.wow-apps.pro/proxybonanza/symfony-proxybonanza_command-update.jpg)](http://cdn.wow-apps.pro/proxybonanza/symfony-proxybonanza_command-update.jpg)
+
+
+## Get random proxy
+
+### Command:
+
+```bash
+./bin/console proxybonanza:random
+```
+
+### Preview:
+
+[![Update command preview](http://cdn.wow-apps.pro/proxybonanza/symfony-proxybonanza_command-random.jpg)](http://cdn.wow-apps.pro/proxybonanza/symfony-proxybonanza_command-random.jpg)
