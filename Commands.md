@@ -68,7 +68,7 @@
 
 | Option | Default value | Accept values |
 |:---:|:---:|:---:|---|
-| --show | "all" | [all | remote | local] |
+| --show | "all" | [all / remote / local] |
 
 ```bash
 ./bin/console proxybonanza:list --show=remote
