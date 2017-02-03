@@ -22,4 +22,4 @@
 
 ### Preview:
 
-![Update command preview](http://cdn.wow-apps.pro/proxybonanza/symfony-proxybonanza_command-update.jpg)
+[![Update command preview](http://cdn.wow-apps.pro/proxybonanza/symfony-proxybonanza_command-update.jpg)](http://cdn.wow-apps.pro/proxybonanza/symfony-proxybonanza_command-update.jpg)
