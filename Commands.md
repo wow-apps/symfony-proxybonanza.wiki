@@ -10,7 +10,9 @@
 
 ### Command:
 
-`./bin/console proxybonanza:update`
+```bash
+./bin/console proxybonanza:update
+```
 
 ### Options:
 
@@ -20,3 +22,4 @@
 
 ### Preview:
 
+![Update command preview](http://cdn.wow-apps.pro/proxybonanza/symfony-proxybonanza_command-update.jpg)
