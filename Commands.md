@@ -1,6 +1,6 @@
 |   |   |   |
 |:---:|:---:|:---:|
-| [Documentation home](https://github.com/wow-apps/symfony-proxybonanza/wiki/) | Commands | [Usage](https://github.com/wow-apps/symfony-proxybonanza/wiki/Usage) |
+| [Installation](https://github.com/wow-apps/symfony-proxybonanza/wiki/) | Commands | [Usage](https://github.com/wow-apps/symfony-proxybonanza/wiki/Usage) |
 |   |   |   |
 
 
